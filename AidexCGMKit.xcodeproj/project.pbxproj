@@ -1,0 +1,1053 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		093F2A2BC027B39248E6588B /* OSLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A4351604E69E6A7DB78099C /* OSLog.swift */; };
+		11EC4FF6C683790698CAE57B /* Locked.swift in Sources */ = {isa = PBXBuildFile; fileRef = E94570988EB5999C84F29DC0 /* Locked.swift */; };
+		12D01FED2D567F26D6590CC9 /* OSLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = B98F0FEBE1571C4FEFB26EF1 /* OSLog.swift */; };
+		146981E146AFA5AEABC4BB27 /* CBPeripheral.swift in Sources */ = {isa = PBXBuildFile; fileRef = F991DCA87837FBAC319388DA /* CBPeripheral.swift */; };
+		1D6734B5C5105979D6810784 /* HKUnit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AF766D47D587BA72A64CCA2 /* HKUnit.swift */; };
+		267E6007A67FDDB27B9D4AD3 /* AidexCGMKitCGMManagerState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E838097399E7B806F4A5B26 /* AidexCGMKitCGMManagerState.swift */; };
+		2BEDA1BA9A9F89FF52A72D39 /* LoopKitUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3D46454F6FD275EC07F56F4D /* LoopKitUI.framework */; };
+		2F53C5CEEEA06C00EC8EDFF3 /* AidexCGMKitUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2343BF6556BFF8AE8003068F /* AidexCGMKitUI.framework */; };
+		2FB42C12F310937CD40E178E /* AidexCGMKitTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DCEAB84F0B939B0CA21FE94 /* AidexCGMKitTests.swift */; };
+		32A37AED3A1C52E4BB3CACE8 /* LocalizedString.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E4AF1AA20A0F7777DB71559 /* LocalizedString.swift */; };
+		35939E570FCD5DADBEBA8C6C /* Image.swift in Sources */ = {isa = PBXBuildFile; fileRef = F692756985C20E4F463DD5D0 /* Image.swift */; };
+		3B2BA7720FD79A51D717BD09 /* AidexCGMKit.h in Headers */ = {isa = PBXBuildFile; fileRef = 54CE90BC7BCD4E5FA862812D /* AidexCGMKit.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3C84C846A26CA407DAE87645 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = C68DAB875176944AFC245F3D /* Localizable.xcstrings */; };
+		3F5DC6AC7461A5B9E02F3BE3 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 77737A307BD636042333EF7A /* Foundation.framework */; };
+		434A40695A90AEA169678741 /* LocalizedString.swift in Sources */ = {isa = PBXBuildFile; fileRef = B62387A62EE8B9BF4243C64B /* LocalizedString.swift */; };
+		495F9151E831408F895E0F49 /* AidexCGMKitUICoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 214F8FFBEC41596B9B57ACBF /* AidexCGMKitUICoordinator.swift */; };
+		4CB9F93B7DF1B957876DF207 /* Data.swift in Sources */ = {isa = PBXBuildFile; fileRef = 305AFD1E08BC1ECEAC635034 /* Data.swift */; };
+
+		53A26A45B8343AD61CB62EB2 /* AidexCGMKitSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D31AA6E2A3A85A1082C9CAE /* AidexCGMKitSettingsView.swift */; };
+		5636A56FCE50442015A5CA32 /* AidexCGMKitCGMManager+UI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96FBEF85329375B8BD231BC6 /* AidexCGMKitCGMManager+UI.swift */; };
+		60CF6B12DA7515241A37ED27 /* AidexCGMKitUI.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 2343BF6556BFF8AE8003068F /* AidexCGMKitUI.framework */; };
+		620009FF190DDF27756F4903 /* AidexCGMKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F1710D2796640BA2E00079AB /* AidexCGMKit.framework */; };
+		7249A0DA087E1CCD8B6417E1 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 77737A307BD636042333EF7A /* Foundation.framework */; };
+		725B5DC8510E32E9E9003760 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 9654014F534742D9FA689C4F /* Localizable.xcstrings */; };
+		732CDEBDCB6E2867D8E70539 /* OSLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = A46B57BA62C9C3BFB185B3D2 /* OSLog.swift */; };
+		7B855C62DC281BAC15EDD603 /* AidexCGMKitUI.h in Headers */ = {isa = PBXBuildFile; fileRef = AF4CE2F9D0A541EC39BCA14C /* AidexCGMKitUI.h */; };
+		808CD3D2DE97ED4CC5A63EAE /* GlucoseLimits.swift in Sources */ = {isa = PBXBuildFile; fileRef = 554137485B8A64EB6A49B068 /* GlucoseLimits.swift */; };
+		849A25605A1302B3801D54F1 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 77737A307BD636042333EF7A /* Foundation.framework */; };
+		8D9E436A637995273809D409 /* AidexCGMKitSettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C9C369BA47A131EB763739A /* AidexCGMKitSettingsViewModel.swift */; };
+		92BBBD23CADA62CF8575B7B3 /* AidexCGMKitLastReading.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17E6D4D768F473D4D01CF7C0 /* AidexCGMKitLastReading.swift */; };
+		9BE5D8EDD078DB5B27F9C852 /* LoopKitUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3D46454F6FD275EC07F56F4D /* LoopKitUI.framework */; };
+		A173A71514B789BEC9F1469A /* AidexCGMKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F1710D2796640BA2E00079AB /* AidexCGMKit.framework */; };
+		A648D24B234BDD6543D17A11 /* AidexCGMKitDeviceStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CB83F1660B31CE52091E6A3 /* AidexCGMKitDeviceStatus.swift */; };
+		A67F98FE121AA9EA3D972467 /* AidexCGMKitSensor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78464BF27D41A50C864AB895 /* AidexCGMKitSensor.swift */; };
+		B5BBF420BFA89E9382FAB9E7 /* AidexCGMKitPlugin.h in Headers */ = {isa = PBXBuildFile; fileRef = E68BCA53B0F1F631B1D29525 /* AidexCGMKitPlugin.h */; };
+		BCB59A168CAF516F84B12572 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 77737A307BD636042333EF7A /* Foundation.framework */; };
+		C105CDC89FC29674F2504D70 /* AidexCGMKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = F1710D2796640BA2E00079AB /* AidexCGMKit.framework */; };
+		D74F1D5796BE541B26940C4E /* AidexCGMKitStartupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1E5CE905DFB9DA1FE838D6F /* AidexCGMKitStartupView.swift */; };
+		DAD0816B5B0A35EFF1A7F487 /* TimeInterval.swift in Sources */ = {isa = PBXBuildFile; fileRef = 979EE4AD6EBCFEAB83DA90AB /* TimeInterval.swift */; };
+		E5FD5ACB57F1D77375C8DCE3 /* AidexCGMKitProgressBarState.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8161B721A8FE41989947B90 /* AidexCGMKitProgressBarState.swift */; };
+		F0F6FCC370581208928142E1 /* AidexCGMKitPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3DA1F5D15D20F1A7B4ADDF1 /* AidexCGMKitPlugin.swift */; };
+		F1DED8741C080E67A8AB5A0B /* AidexCGMKitCGMManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABB80688F33C65F1485ED0A1 /* AidexCGMKitCGMManager.swift */; };
+		96D4EFDEA12651CC3B2E39C8 /* AidexConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC50214DB9B96A37892CB8BB /* AidexConstants.swift */; };
+		C9BB986998B95698120CF1BF /* DataTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DA5B9FC1A4377EB2F9A6E13 /* DataTypes.swift */; };
+		3E396204F844944C4DE0B74D /* SerialCrypto.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF6178038F9F5C13C9A480BB /* SerialCrypto.swift */; };
+		A4572405512FCBCAED1A2AA7 /* CRC8.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94723F598AB85198A3689D8B /* CRC8.swift */; };
+		473B1E1C5446E808BC16ADE3 /* CRC16.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56E25984B456008BC225B7F8 /* CRC16.swift */; };
+		97C91F1A6C551DC6B32EA71C /* AESCFB.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6302262609C5F9BEB903E1B7 /* AESCFB.swift */; };
+		E7D712F7A407EBDDD10EA286 /* AidexKeyExchange.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B2B839B661418798B613854 /* AidexKeyExchange.swift */; };
+		9282425F99B5A134BAE99B2C /* AidexCommandBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83076C742C2370D147A06A31 /* AidexCommandBuilder.swift */; };
+		C9582BE9435A2CCDE1C7D763 /* AidexParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = C51EC5EF791CA864BD8D0408 /* AidexParser.swift */; };
+		BD95AC27AE1C387801296592 /* AidexProvisioningStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C407760195602A91F8BDDA8 /* AidexProvisioningStore.swift */; };
+		A18AF3F147A0AE2613BCA718 /* AidexPairKeyVault.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCCF26FE9D544A038D7F1316 /* AidexPairKeyVault.swift */; };
+		B1C44A38C5424DFE117104C8 /* AidexPairKeyBackup.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEA756359DFE61AFC6FE4B57 /* AidexPairKeyBackup.swift */; };
+		453B9AEDD96B9BBE8A38BB1F /* AidexRuntimePolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA3575EE8820B0FF30461D6C /* AidexRuntimePolicy.swift */; };
+		18A9A056A001D7095ADD5E99 /* AidexWearProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C95E5A48F22CF1A829A4124 /* AidexWearProfile.swift */; };
+		ECE8559538219B31BA512C22 /* AidexSensor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 973BC252D1998192B116D6CC /* AidexSensor.swift */; };
+		B5CF8271E90DFD3097A8D66D /* AiDexCnProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3FEA98D4F35D0AE90554BCF /* AiDexCnProtocol.swift */; };
+		147C23E9C1430CCFF4662C8F /* AiDexCnCloudClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42A066DD2D226AB9B6F11CA1 /* AiDexCnCloudClient.swift */; };
+		1DF93E636B43B3CF727F13EC /* AidexSensorDelegates.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE8A4104E40A2B891C9F3D82 /* AidexSensorDelegates.swift */; };
+		82E8684E2A1349804E056DE4 /* AidexGlucosePointCGMKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 198685E5E14A7F6D4596A984 /* AidexGlucosePointCGMKit.swift */; };
+		F228D9499BDB363BCC4BAC94 /* AidexCGMKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F1710D2796640BA2E00079AB /* AidexCGMKit.framework */; };
+		FC8F018054D41D975B41C116 /* Bundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2D6AFAF4173D5AA85C454CB /* Bundle.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0A8A2B12A0A4F3D79600B0D1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 05F28A9E25B0AA38854EDF8E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 15DE593DDAEA8AA18D0414D1;
+			remoteInfo = AidexCGMKit;
+		};
+		24B4850EF7641EF87F621A78 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 05F28A9E25B0AA38854EDF8E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 81213DFC4D8614582C15E299;
+			remoteInfo = AidexCGMKitUI;
+		};
+		6D273F47F44A6656B58E8FB6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 05F28A9E25B0AA38854EDF8E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 15DE593DDAEA8AA18D0414D1;
+			remoteInfo = AidexCGMKit;
+		};
+		D74EF847C5C683D6F2F33B06 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 05F28A9E25B0AA38854EDF8E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 15DE593DDAEA8AA18D0414D1;
+			remoteInfo = AidexCGMKit;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		FBA2A4AADFE3DF06562C5636 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				C105CDC89FC29674F2504D70 /* AidexCGMKit.framework in Embed Frameworks */,
+				60CF6B12DA7515241A37ED27 /* AidexCGMKitUI.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		17E6D4D768F473D4D01CF7C0 /* AidexCGMKitLastReading.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AidexCGMKitLastReading.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/AidexCGMKitCGMManager/AidexCGMKitLastReading.swift; sourceTree = "<group>"; };
+		214F8FFBEC41596B9B57ACBF /* AidexCGMKitUICoordinator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AidexCGMKitUICoordinator.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKitUI/AidexCGMKitCGMManager/AidexCGMKitUICoordinator.swift; sourceTree = "<group>"; };
+		2343BF6556BFF8AE8003068F /* AidexCGMKitUI.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AidexCGMKitUI.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		2CB83F1660B31CE52091E6A3 /* AidexCGMKitDeviceStatus.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AidexCGMKitDeviceStatus.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/AidexCGMKitCGMManager/AidexCGMKitDeviceStatus.swift; sourceTree = "<group>"; };
+		305AFD1E08BC1ECEAC635034 /* Data.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Data.swift; path = ../../LoopWorkspace/AidexCGMKit/Common/Data.swift; sourceTree = "<group>"; };
+		3A4351604E69E6A7DB78099C /* OSLog.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = OSLog.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/OSLog.swift; sourceTree = "<group>"; };
+		3D46454F6FD275EC07F56F4D /* LoopKitUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = LoopKitUI.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		3DCEAB84F0B939B0CA21FE94 /* AidexCGMKitTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AidexCGMKitTests.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKitTests/AidexCGMKitTests.swift; sourceTree = "<group>"; };
+		54CE90BC7BCD4E5FA862812D /* AidexCGMKit.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AidexCGMKit.h; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/AidexCGMKit.h; sourceTree = "<group>"; };
+		554137485B8A64EB6A49B068 /* GlucoseLimits.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = GlucoseLimits.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/GlucoseLimits.swift; sourceTree = "<group>"; };
+		55A677363BF3DC8577D4C037 /* AidexCGMKitTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; path = AidexCGMKitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5AF766D47D587BA72A64CCA2 /* HKUnit.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HKUnit.swift; path = ../../LoopWorkspace/AidexCGMKit/Common/HKUnit.swift; sourceTree = "<group>"; };
+		5E4AF1AA20A0F7777DB71559 /* LocalizedString.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LocalizedString.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKitUI/LocalizedString.swift; sourceTree = "<group>"; };
+		77737A307BD636042333EF7A /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		78464BF27D41A50C864AB895 /* AidexCGMKitSensor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AidexCGMKitSensor.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/AidexCGMKitCGMManager/AidexCGMKitSensor.swift; sourceTree = "<group>"; };
+		8D31AA6E2A3A85A1082C9CAE /* AidexCGMKitSettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AidexCGMKitSettingsView.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKitUI/Views/AidexCGMKitSettingsView.swift; sourceTree = "<group>"; };
+		8D8D1890681FB81874632D54 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = Info.plist; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKitPlugin/Info.plist; sourceTree = "<group>"; };
+		8E838097399E7B806F4A5B26 /* AidexCGMKitCGMManagerState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AidexCGMKitCGMManagerState.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/AidexCGMKitCGMManager/AidexCGMKitCGMManagerState.swift; sourceTree = "<group>"; };
+		9654014F534742D9FA689C4F /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; name = Localizable.xcstrings; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKitUI/Localizable.xcstrings; sourceTree = "<group>"; };
+		96FBEF85329375B8BD231BC6 /* AidexCGMKitCGMManager+UI.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "AidexCGMKitCGMManager+UI.swift"; path = "../../LoopWorkspace/AidexCGMKit/AidexCGMKitUI/AidexCGMKitCGMManager/AidexCGMKitCGMManager+UI.swift"; sourceTree = "<group>"; };
+		979EE4AD6EBCFEAB83DA90AB /* TimeInterval.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TimeInterval.swift; path = ../../LoopWorkspace/AidexCGMKit/Common/TimeInterval.swift; sourceTree = "<group>"; };
+		9B75A0E35A240108286623C5 /* AidexCGMKitPlugin.loopplugin */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AidexCGMKitPlugin.loopplugin; sourceTree = BUILT_PRODUCTS_DIR; };
+		9C9C369BA47A131EB763739A /* AidexCGMKitSettingsViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AidexCGMKitSettingsViewModel.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKitUI/Views/AidexCGMKitSettingsViewModel.swift; sourceTree = "<group>"; };
+		A3DA1F5D15D20F1A7B4ADDF1 /* AidexCGMKitPlugin.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AidexCGMKitPlugin.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKitPlugin/AidexCGMKitPlugin.swift; sourceTree = "<group>"; };
+		A46B57BA62C9C3BFB185B3D2 /* OSLog.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = OSLog.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKitPlugin/OSLog.swift; sourceTree = "<group>"; };
+		ABB80688F33C65F1485ED0A1 /* AidexCGMKitCGMManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AidexCGMKitCGMManager.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/AidexCGMKitCGMManager/AidexCGMKitCGMManager.swift; sourceTree = "<group>"; };
+		EC50214DB9B96A37892CB8BB /* AidexConstants.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AidexConstants.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/AidexProtocol/AidexConstants.swift; sourceTree = "<group>"; };
+		8DA5B9FC1A4377EB2F9A6E13 /* DataTypes.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DataTypes.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/AidexProtocol/DataTypes.swift; sourceTree = "<group>"; };
+		FF6178038F9F5C13C9A480BB /* SerialCrypto.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SerialCrypto.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/AidexProtocol/SerialCrypto.swift; sourceTree = "<group>"; };
+		94723F598AB85198A3689D8B /* CRC8.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CRC8.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/AidexProtocol/CRC8.swift; sourceTree = "<group>"; };
+		56E25984B456008BC225B7F8 /* CRC16.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CRC16.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/AidexProtocol/CRC16.swift; sourceTree = "<group>"; };
+		6302262609C5F9BEB903E1B7 /* AESCFB.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AESCFB.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/AidexProtocol/AESCFB.swift; sourceTree = "<group>"; };
+		1B2B839B661418798B613854 /* AidexKeyExchange.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AidexKeyExchange.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/AidexProtocol/AidexKeyExchange.swift; sourceTree = "<group>"; };
+		83076C742C2370D147A06A31 /* AidexCommandBuilder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AidexCommandBuilder.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/AidexProtocol/AidexCommandBuilder.swift; sourceTree = "<group>"; };
+		C51EC5EF791CA864BD8D0408 /* AidexParser.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AidexParser.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/AidexProtocol/AidexParser.swift; sourceTree = "<group>"; };
+		5C407760195602A91F8BDDA8 /* AidexProvisioningStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AidexProvisioningStore.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/AidexProtocol/AidexProvisioningStore.swift; sourceTree = "<group>"; };
+		CCCF26FE9D544A038D7F1316 /* AidexPairKeyVault.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AidexPairKeyVault.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/AidexProtocol/AidexPairKeyVault.swift; sourceTree = "<group>"; };
+		CEA756359DFE61AFC6FE4B57 /* AidexPairKeyBackup.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AidexPairKeyBackup.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/AidexProtocol/AidexPairKeyBackup.swift; sourceTree = "<group>"; };
+		EA3575EE8820B0FF30461D6C /* AidexRuntimePolicy.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AidexRuntimePolicy.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/AidexProtocol/AidexRuntimePolicy.swift; sourceTree = "<group>"; };
+		6C95E5A48F22CF1A829A4124 /* AidexWearProfile.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AidexWearProfile.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/AidexProtocol/AidexWearProfile.swift; sourceTree = "<group>"; };
+		973BC252D1998192B116D6CC /* AidexSensor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AidexSensor.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/AidexProtocol/AidexSensor.swift; sourceTree = "<group>"; };
+		E3FEA98D4F35D0AE90554BCF /* AiDexCnProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AiDexCnProtocol.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/AidexProtocol/CnCloud/AiDexCnProtocol.swift; sourceTree = "<group>"; };
+		42A066DD2D226AB9B6F11CA1 /* AiDexCnCloudClient.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AiDexCnCloudClient.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/AidexProtocol/CnCloud/AiDexCnCloudClient.swift; sourceTree = "<group>"; };
+		BE8A4104E40A2B891C9F3D82 /* AidexSensorDelegates.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AidexSensorDelegates.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/AidexProtocol/AidexSensorDelegates.swift; sourceTree = "<group>"; };
+		198685E5E14A7F6D4596A984 /* AidexGlucosePointCGMKit.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AidexGlucosePointCGMKit.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/AidexCGMKitCGMManager/AidexGlucosePointCGMKit.swift; sourceTree = "<group>"; };
+		AF4CE2F9D0A541EC39BCA14C /* AidexCGMKitUI.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AidexCGMKitUI.h; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKitUI/AidexCGMKitUI.h; sourceTree = "<group>"; };
+		B62387A62EE8B9BF4243C64B /* LocalizedString.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LocalizedString.swift; path = ../../LoopWorkspace/AidexCGMKit/Common/LocalizedString.swift; sourceTree = "<group>"; };
+		B98F0FEBE1571C4FEFB26EF1 /* OSLog.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = OSLog.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKitUI/OSLog.swift; sourceTree = "<group>"; };
+		C68DAB875176944AFC245F3D /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; name = Localizable.xcstrings; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/Localizable.xcstrings; sourceTree = "<group>"; };
+		E2D6AFAF4173D5AA85C454CB /* Bundle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Bundle.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKitUI/Extensions/Bundle.swift; sourceTree = "<group>"; };
+		E68BCA53B0F1F631B1D29525 /* AidexCGMKitPlugin.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AidexCGMKitPlugin.h; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKitPlugin/AidexCGMKitPlugin.h; sourceTree = "<group>"; };
+		E8161B721A8FE41989947B90 /* AidexCGMKitProgressBarState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AidexCGMKitProgressBarState.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKitUI/Views/AidexCGMKitProgressBarState.swift; sourceTree = "<group>"; };
+		E94570988EB5999C84F29DC0 /* Locked.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Locked.swift; path = ../../LoopWorkspace/AidexCGMKit/Common/Locked.swift; sourceTree = "<group>"; };
+		F1710D2796640BA2E00079AB /* AidexCGMKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AidexCGMKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F1E5CE905DFB9DA1FE838D6F /* AidexCGMKitStartupView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AidexCGMKitStartupView.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKitUI/Views/AidexCGMKitStartupView.swift; sourceTree = "<group>"; };
+		F692756985C20E4F463DD5D0 /* Image.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Image.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKitUI/Extensions/Image.swift; sourceTree = "<group>"; };
+		F991DCA87837FBAC319388DA /* CBPeripheral.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CBPeripheral.swift; path = ../../LoopWorkspace/AidexCGMKit/AidexCGMKit/CBPeripheral.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		83681F9CDAF57215CA121184 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7249A0DA087E1CCD8B6417E1 /* Foundation.framework in Frameworks */,
+				9BE5D8EDD078DB5B27F9C852 /* LoopKitUI.framework in Frameworks */,
+				620009FF190DDF27756F4903 /* AidexCGMKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C3C67BF0C486098EDD6BBA3F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BCB59A168CAF516F84B12572 /* Foundation.framework in Frameworks */,
+				2BEDA1BA9A9F89FF52A72D39 /* LoopKitUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C977D4DC116876D747E6A318 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				849A25605A1302B3801D54F1 /* Foundation.framework in Frameworks */,
+				A173A71514B789BEC9F1469A /* AidexCGMKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DD63712C32C2894593383050 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3F5DC6AC7461A5B9E02F3BE3 /* Foundation.framework in Frameworks */,
+				F228D9499BDB363BCC4BAC94 /* AidexCGMKit.framework in Frameworks */,
+				2F53C5CEEEA06C00EC8EDFF3 /* AidexCGMKitUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		06923E3AAE78A25D2A18BE9D /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				77737A307BD636042333EF7A /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		24D51DFA076B9B3E633E422A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				06923E3AAE78A25D2A18BE9D /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		3225DD765993865C9EE6767E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		73253335896EBD40594D7843 /* AidexCGMKit */ = {
+			isa = PBXGroup;
+			children = (
+				ABB80688F33C65F1485ED0A1 /* AidexCGMKitCGMManager.swift */,
+				EC50214DB9B96A37892CB8BB /* AidexConstants.swift */,
+				8DA5B9FC1A4377EB2F9A6E13 /* DataTypes.swift */,
+				FF6178038F9F5C13C9A480BB /* SerialCrypto.swift */,
+				94723F598AB85198A3689D8B /* CRC8.swift */,
+				56E25984B456008BC225B7F8 /* CRC16.swift */,
+				6302262609C5F9BEB903E1B7 /* AESCFB.swift */,
+				1B2B839B661418798B613854 /* AidexKeyExchange.swift */,
+				83076C742C2370D147A06A31 /* AidexCommandBuilder.swift */,
+				C51EC5EF791CA864BD8D0408 /* AidexParser.swift */,
+				5C407760195602A91F8BDDA8 /* AidexProvisioningStore.swift */,
+				CCCF26FE9D544A038D7F1316 /* AidexPairKeyVault.swift */,
+				CEA756359DFE61AFC6FE4B57 /* AidexPairKeyBackup.swift */,
+				EA3575EE8820B0FF30461D6C /* AidexRuntimePolicy.swift */,
+				6C95E5A48F22CF1A829A4124 /* AidexWearProfile.swift */,
+				973BC252D1998192B116D6CC /* AidexSensor.swift */,
+				E3FEA98D4F35D0AE90554BCF /* AiDexCnProtocol.swift */,
+				42A066DD2D226AB9B6F11CA1 /* AiDexCnCloudClient.swift */,
+				BE8A4104E40A2B891C9F3D82 /* AidexSensorDelegates.swift */,
+				198685E5E14A7F6D4596A984 /* AidexGlucosePointCGMKit.swift */,
+				8E838097399E7B806F4A5B26 /* AidexCGMKitCGMManagerState.swift */,
+				2CB83F1660B31CE52091E6A3 /* AidexCGMKitDeviceStatus.swift */,
+				17E6D4D768F473D4D01CF7C0 /* AidexCGMKitLastReading.swift */,
+				78464BF27D41A50C864AB895 /* AidexCGMKitSensor.swift */,
+				F991DCA87837FBAC319388DA /* CBPeripheral.swift */,
+				554137485B8A64EB6A49B068 /* GlucoseLimits.swift */,
+				3A4351604E69E6A7DB78099C /* OSLog.swift */,
+				54CE90BC7BCD4E5FA862812D /* AidexCGMKit.h */,
+				C68DAB875176944AFC245F3D /* Localizable.xcstrings */,
+			);
+			name = AidexCGMKit;
+			sourceTree = "<group>";
+		};
+		770D320ED239AA4797561589 = {
+			isa = PBXGroup;
+			children = (
+				3225DD765993865C9EE6767E /* Products */,
+				24D51DFA076B9B3E633E422A /* Frameworks */,
+				A20A3881D833B346C7D72894 /* Frameworks */,
+				D5DED16E4A25FAAB60D9D18A /* Products */,
+				73253335896EBD40594D7843 /* AidexCGMKit */,
+				872F27668F99BC55F3D46326 /* Common */,
+				949C59E6E239A60E4DA4E38B /* AidexCGMKitUI */,
+				B6A88D0E9C77F46E6FE420A0 /* AidexCGMKitPlugin */,
+				D545A17A97BFA6C1F834E5F7 /* AidexCGMKitTests */,
+			);
+			sourceTree = "<group>";
+		};
+		872F27668F99BC55F3D46326 /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				305AFD1E08BC1ECEAC635034 /* Data.swift */,
+				5AF766D47D587BA72A64CCA2 /* HKUnit.swift */,
+				B62387A62EE8B9BF4243C64B /* LocalizedString.swift */,
+				E94570988EB5999C84F29DC0 /* Locked.swift */,
+				979EE4AD6EBCFEAB83DA90AB /* TimeInterval.swift */,
+			);
+			name = Common;
+			sourceTree = "<group>";
+		};
+		949C59E6E239A60E4DA4E38B /* AidexCGMKitUI */ = {
+			isa = PBXGroup;
+			children = (
+				96FBEF85329375B8BD231BC6 /* AidexCGMKitCGMManager+UI.swift */,
+				214F8FFBEC41596B9B57ACBF /* AidexCGMKitUICoordinator.swift */,
+				E2D6AFAF4173D5AA85C454CB /* Bundle.swift */,
+				F692756985C20E4F463DD5D0 /* Image.swift */,
+				5E4AF1AA20A0F7777DB71559 /* LocalizedString.swift */,
+				B98F0FEBE1571C4FEFB26EF1 /* OSLog.swift */,
+				E8161B721A8FE41989947B90 /* AidexCGMKitProgressBarState.swift */,
+				8D31AA6E2A3A85A1082C9CAE /* AidexCGMKitSettingsView.swift */,
+				9C9C369BA47A131EB763739A /* AidexCGMKitSettingsViewModel.swift */,
+				F1E5CE905DFB9DA1FE838D6F /* AidexCGMKitStartupView.swift */,
+				AF4CE2F9D0A541EC39BCA14C /* AidexCGMKitUI.h */,
+				9654014F534742D9FA689C4F /* Localizable.xcstrings */,
+			);
+			name = AidexCGMKitUI;
+			sourceTree = "<group>";
+		};
+		A20A3881D833B346C7D72894 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3D46454F6FD275EC07F56F4D /* LoopKitUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		B6A88D0E9C77F46E6FE420A0 /* AidexCGMKitPlugin */ = {
+			isa = PBXGroup;
+			children = (
+				A3DA1F5D15D20F1A7B4ADDF1 /* AidexCGMKitPlugin.swift */,
+				A46B57BA62C9C3BFB185B3D2 /* OSLog.swift */,
+				E68BCA53B0F1F631B1D29525 /* AidexCGMKitPlugin.h */,
+				8D8D1890681FB81874632D54 /* Info.plist */,
+			);
+			name = AidexCGMKitPlugin;
+			sourceTree = "<group>";
+		};
+		D545A17A97BFA6C1F834E5F7 /* AidexCGMKitTests */ = {
+			isa = PBXGroup;
+			children = (
+				3DCEAB84F0B939B0CA21FE94 /* AidexCGMKitTests.swift */,
+			);
+			name = AidexCGMKitTests;
+			sourceTree = "<group>";
+		};
+		D5DED16E4A25FAAB60D9D18A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F1710D2796640BA2E00079AB /* AidexCGMKit.framework */,
+				2343BF6556BFF8AE8003068F /* AidexCGMKitUI.framework */,
+				9B75A0E35A240108286623C5 /* AidexCGMKitPlugin.loopplugin */,
+				55A677363BF3DC8577D4C037 /* AidexCGMKitTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		304CE3FE4AF26054E6CE4C12 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B5BBF420BFA89E9382FAB9E7 /* AidexCGMKitPlugin.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		523D6606A74B26CBC361C15F /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7B855C62DC281BAC15EDD603 /* AidexCGMKitUI.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4296EE4DFCFBAE918DF1519 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8B2038A78010D8B57638CDF /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3B2BA7720FD79A51D717BD09 /* AidexCGMKit.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		15DE593DDAEA8AA18D0414D1 /* AidexCGMKit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5DD38C14028DC2AA40BD2BE5 /* Build configuration list for PBXNativeTarget "AidexCGMKit" */;
+			buildPhases = (
+				D8B2038A78010D8B57638CDF /* Headers */,
+				DCDDBC5253001B49C0A43DE0 /* Sources */,
+				C3C67BF0C486098EDD6BBA3F /* Frameworks */,
+				7B0D92C223E8FDF9683726E1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AidexCGMKit;
+			productName = AidexCGMKit;
+			productReference = F1710D2796640BA2E00079AB /* AidexCGMKit.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		81213DFC4D8614582C15E299 /* AidexCGMKitUI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 876A904F000D5C23767574EA /* Build configuration list for PBXNativeTarget "AidexCGMKitUI" */;
+			buildPhases = (
+				523D6606A74B26CBC361C15F /* Headers */,
+				95A02EFF4DD90AEB0BE8C64A /* Sources */,
+				83681F9CDAF57215CA121184 /* Frameworks */,
+				BB140824FA8EC027852CBD54 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				54D65E12BC32592714276A59 /* PBXTargetDependency */,
+			);
+			name = AidexCGMKitUI;
+			productName = AidexCGMKitUI;
+			productReference = 2343BF6556BFF8AE8003068F /* AidexCGMKitUI.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		D182EE54337FE1EE5D1F6797 /* AidexCGMKitTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 57EBE59E1CE75C4D3C07416C /* Build configuration list for PBXNativeTarget "AidexCGMKitTests" */;
+			buildPhases = (
+				FCBAFFC69781528BBB6D7FF7 /* Sources */,
+				C977D4DC116876D747E6A318 /* Frameworks */,
+				F5F48A0BA149BBE683E8F402 /* Resources */,
+				C4296EE4DFCFBAE918DF1519 /* Headers */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				91D9C5FBB4181EC61AAB9CBE /* PBXTargetDependency */,
+			);
+			name = AidexCGMKitTests;
+			productName = AidexCGMKitTests;
+			productReference = 55A677363BF3DC8577D4C037 /* AidexCGMKitTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DF6D1454E06CDC6097CE1EF8 /* AidexCGMKitPlugin */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 191E0ED3250A52311AD5DCF2 /* Build configuration list for PBXNativeTarget "AidexCGMKitPlugin" */;
+			buildPhases = (
+				304CE3FE4AF26054E6CE4C12 /* Headers */,
+				7E4E9D68A9D6216354830C1C /* Sources */,
+				DD63712C32C2894593383050 /* Frameworks */,
+				CFC64308BBDD50AE4104AF8A /* Resources */,
+				FBA2A4AADFE3DF06562C5636 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A7A0CFE7AC45E91F4540FA76 /* PBXTargetDependency */,
+				DC281BB840DA67CED000F0D6 /* PBXTargetDependency */,
+			);
+			name = AidexCGMKitPlugin;
+			productName = AidexCGMKitPlugin;
+			productReference = 9B75A0E35A240108286623C5 /* AidexCGMKitPlugin.loopplugin */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		05F28A9E25B0AA38854EDF8E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = D62BB4571C1DEE0E852BE119 /* Build configuration list for PBXProject "AidexCGMKit" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 770D320ED239AA4797561589;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 100;
+			productRefGroup = 3225DD765993865C9EE6767E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				15DE593DDAEA8AA18D0414D1 /* AidexCGMKit */,
+				81213DFC4D8614582C15E299 /* AidexCGMKitUI */,
+				DF6D1454E06CDC6097CE1EF8 /* AidexCGMKitPlugin */,
+				D182EE54337FE1EE5D1F6797 /* AidexCGMKitTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7B0D92C223E8FDF9683726E1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3C84C846A26CA407DAE87645 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB140824FA8EC027852CBD54 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				725B5DC8510E32E9E9003760 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CFC64308BBDD50AE4104AF8A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5F48A0BA149BBE683E8F402 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7E4E9D68A9D6216354830C1C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F0F6FCC370581208928142E1 /* AidexCGMKitPlugin.swift in Sources */,
+				732CDEBDCB6E2867D8E70539 /* OSLog.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		95A02EFF4DD90AEB0BE8C64A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5636A56FCE50442015A5CA32 /* AidexCGMKitCGMManager+UI.swift in Sources */,
+				495F9151E831408F895E0F49 /* AidexCGMKitUICoordinator.swift in Sources */,
+				FC8F018054D41D975B41C116 /* Bundle.swift in Sources */,
+				35939E570FCD5DADBEBA8C6C /* Image.swift in Sources */,
+				32A37AED3A1C52E4BB3CACE8 /* LocalizedString.swift in Sources */,
+				12D01FED2D567F26D6590CC9 /* OSLog.swift in Sources */,
+				E5FD5ACB57F1D77375C8DCE3 /* AidexCGMKitProgressBarState.swift in Sources */,
+				53A26A45B8343AD61CB62EB2 /* AidexCGMKitSettingsView.swift in Sources */,
+				8D9E436A637995273809D409 /* AidexCGMKitSettingsViewModel.swift in Sources */,
+				D74F1D5796BE541B26940C4E /* AidexCGMKitStartupView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DCDDBC5253001B49C0A43DE0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F1DED8741C080E67A8AB5A0B /* AidexCGMKitCGMManager.swift in Sources */,
+				96D4EFDEA12651CC3B2E39C8 /* AidexConstants.swift in Sources */,
+				C9BB986998B95698120CF1BF /* DataTypes.swift in Sources */,
+				3E396204F844944C4DE0B74D /* SerialCrypto.swift in Sources */,
+				A4572405512FCBCAED1A2AA7 /* CRC8.swift in Sources */,
+				473B1E1C5446E808BC16ADE3 /* CRC16.swift in Sources */,
+				97C91F1A6C551DC6B32EA71C /* AESCFB.swift in Sources */,
+				E7D712F7A407EBDDD10EA286 /* AidexKeyExchange.swift in Sources */,
+				9282425F99B5A134BAE99B2C /* AidexCommandBuilder.swift in Sources */,
+				C9582BE9435A2CCDE1C7D763 /* AidexParser.swift in Sources */,
+				BD95AC27AE1C387801296592 /* AidexProvisioningStore.swift in Sources */,
+				A18AF3F147A0AE2613BCA718 /* AidexPairKeyVault.swift in Sources */,
+				B1C44A38C5424DFE117104C8 /* AidexPairKeyBackup.swift in Sources */,
+				453B9AEDD96B9BBE8A38BB1F /* AidexRuntimePolicy.swift in Sources */,
+				18A9A056A001D7095ADD5E99 /* AidexWearProfile.swift in Sources */,
+				ECE8559538219B31BA512C22 /* AidexSensor.swift in Sources */,
+				B5CF8271E90DFD3097A8D66D /* AiDexCnProtocol.swift in Sources */,
+				147C23E9C1430CCFF4662C8F /* AiDexCnCloudClient.swift in Sources */,
+				1DF93E636B43B3CF727F13EC /* AidexSensorDelegates.swift in Sources */,
+				82E8684E2A1349804E056DE4 /* AidexGlucosePointCGMKit.swift in Sources */,
+				267E6007A67FDDB27B9D4AD3 /* AidexCGMKitCGMManagerState.swift in Sources */,
+				A648D24B234BDD6543D17A11 /* AidexCGMKitDeviceStatus.swift in Sources */,
+				92BBBD23CADA62CF8575B7B3 /* AidexCGMKitLastReading.swift in Sources */,
+				A67F98FE121AA9EA3D972467 /* AidexCGMKitSensor.swift in Sources */,
+				146981E146AFA5AEABC4BB27 /* CBPeripheral.swift in Sources */,
+				808CD3D2DE97ED4CC5A63EAE /* GlucoseLimits.swift in Sources */,
+				093F2A2BC027B39248E6588B /* OSLog.swift in Sources */,
+				4CB9F93B7DF1B957876DF207 /* Data.swift in Sources */,
+				1D6734B5C5105979D6810784 /* HKUnit.swift in Sources */,
+				434A40695A90AEA169678741 /* LocalizedString.swift in Sources */,
+				11EC4FF6C683790698CAE57B /* Locked.swift in Sources */,
+				DAD0816B5B0A35EFF1A7F487 /* TimeInterval.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FCBAFFC69781528BBB6D7FF7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2FB42C12F310937CD40E178E /* AidexCGMKitTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		54D65E12BC32592714276A59 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AidexCGMKit;
+			target = 15DE593DDAEA8AA18D0414D1 /* AidexCGMKit */;
+			targetProxy = 6D273F47F44A6656B58E8FB6 /* PBXContainerItemProxy */;
+		};
+		91D9C5FBB4181EC61AAB9CBE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AidexCGMKit;
+			target = 15DE593DDAEA8AA18D0414D1 /* AidexCGMKit */;
+			targetProxy = D74EF847C5C683D6F2F33B06 /* PBXContainerItemProxy */;
+		};
+		A7A0CFE7AC45E91F4540FA76 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AidexCGMKit;
+			target = 15DE593DDAEA8AA18D0414D1 /* AidexCGMKit */;
+			targetProxy = 0A8A2B12A0A4F3D79600B0D1 /* PBXContainerItemProxy */;
+		};
+		DC281BB840DA67CED000F0D6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AidexCGMKitUI;
+			target = 81213DFC4D8614582C15E299 /* AidexCGMKitUI */;
+			targetProxy = 24B4850EF7641EF87F621A78 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0E83CDEAA9934AFC7D81948A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = "";
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks @loader_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks @loader_path/Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 12.6;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.loopkit.AidexCGMKit;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = auto;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		1BD4435D36F00A17CDEBE5EA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				LOCALIZED_STRING_MACRO_NAMES = "NSLocalizedString CFCopyLocalizedString LocalizedString";
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		38C12CC392F976A8B0A39948 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = NO;
+				DEVELOPMENT_TEAM = "";
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AidexCGMKitPlugin/Info.plist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_DYLIB_INSTALL_NAME = "";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.loopkit.AidexCGMKitPlugin;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+				WRAPPER_EXTENSION = loopplugin;
+			};
+			name = Release;
+		};
+		3CA071F1A1429BAD60897B84 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = NO;
+				DEVELOPMENT_TEAM = "";
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AidexCGMKitPlugin/Info.plist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_DYLIB_INSTALL_NAME = "";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.loopkit.AidexCGMKitPlugin;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				WRAPPER_EXTENSION = loopplugin;
+			};
+			name = Debug;
+		};
+		624847AC72EA9E1D451C2843 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = "";
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.loopkit.AidexCGMKitUI;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B5CA97994997FD4D87EA7A46 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.6;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.loopkit.AidexCGMKitTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		CECCAF2B6A662491FD3CCF18 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				LOCALIZED_STRING_MACRO_NAMES = "NSLocalizedString CFCopyLocalizedString LocalizedString";
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		D5DE5E077BC6D9A496D7DD18 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.6;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.loopkit.AidexCGMKitTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		D71ED37A2EFE25E541610DBB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = "";
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks @loader_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks @loader_path/Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 12.6;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.loopkit.AidexCGMKit;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = auto;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		EA14C170D97774FAD148EDBB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = "";
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.loopkit.AidexCGMKitUI;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		191E0ED3250A52311AD5DCF2 /* Build configuration list for PBXNativeTarget "AidexCGMKitPlugin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				38C12CC392F976A8B0A39948 /* Release */,
+				3CA071F1A1429BAD60897B84 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		57EBE59E1CE75C4D3C07416C /* Build configuration list for PBXNativeTarget "AidexCGMKitTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B5CA97994997FD4D87EA7A46 /* Release */,
+				D5DE5E077BC6D9A496D7DD18 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5DD38C14028DC2AA40BD2BE5 /* Build configuration list for PBXNativeTarget "AidexCGMKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0E83CDEAA9934AFC7D81948A /* Release */,
+				D71ED37A2EFE25E541610DBB /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		876A904F000D5C23767574EA /* Build configuration list for PBXNativeTarget "AidexCGMKitUI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA14C170D97774FAD148EDBB /* Release */,
+				624847AC72EA9E1D451C2843 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D62BB4571C1DEE0E852BE119 /* Build configuration list for PBXProject "AidexCGMKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1BD4435D36F00A17CDEBE5EA /* Debug */,
+				CECCAF2B6A662491FD3CCF18 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 05F28A9E25B0AA38854EDF8E /* Project object */;
+}

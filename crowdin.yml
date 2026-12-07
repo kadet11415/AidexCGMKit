@@ -1,0 +1,7 @@
+files:
+  - source: /AidexCGMKit/Localizable.xcstrings
+    translation: /AidexCGMKit/Localizable.xcstrings
+    multilingual: 1
+  - source: /AidexCGMKitUI/Localizable.xcstrings
+    translation: /AidexCGMKitUI/Localizable.xcstrings
+    multilingual: 1
